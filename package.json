@@ -2,9 +2,18 @@
   "name": "ma-todo",
   "version": "1.0.0",
   "description": "Une petite liste de tâches en mémoire",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "type": "module",
   "private": true,
   "scripts": {
-    "start": "node index.js"
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
   }
 }
